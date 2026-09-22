@@ -3,40 +3,39 @@ public class Person {
     private int age;
     private String email;
 
-    String getName()
+    public String getName()
     {
         return this.name;
     }//ends getName
 
-    void setName(String name)
+    public void setName(String name)
     {
         this.name = name;
     }//ends setName
 
-    int getAge()
+    public int getAge()
     {
         return this.age;
     }//engs getAge
 
-    void setAge(int age)
+    public void setAge(int age)
     {
         this.age = age;
     }//ends setAge
 
-    String getEmail()
+    public String getEmail()
     {
         return this.email;
     }//ends getEmail
 
-    void setEmail(String email)
+    public void setEmail(String email)
     {
         this.email = email;
     }//ends setEmail
 
-    String displayInfo(String this.name, int this.age, String this.email)
+    public void displayInfo()
     {
-        String info = "Personal Information\n-----------------\nName: " + this.name + "\nAge: " + this.age + "\nEmail: " + this.email;
-        return info;
+        System.out.println("Personal Information\n-----------------\nName: " + this.name + "\nAge: " + this.age + "\nEmail: " + this.email);
     }//ends displayInfo
 
 }//ends class
